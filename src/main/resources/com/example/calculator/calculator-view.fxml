@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.calculator.CalculatorController"
+      stylesheets="@style.css">
+    <Label fx:id="equation" maxWidth="Infinity"/>
+    <Label fx:id="result" maxWidth="Infinity"/>
+    <GridPane vgap="5" hgap="5">
+
+        <Button fx:id="clearButton" text="CE" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Button fx:id="clearEverythingButton" text="C" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Button fx:id="backspaceButton" text="⌫" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <Button fx:id="divideButton" text="/" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Button fx:id="sevenButton" text="7" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Button fx:id="eightButton" text="8" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Button fx:id="nineButton" text="9" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <Button fx:id="multiplyButton" text="x" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Button fx:id="fourButton" text="4" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Button fx:id="fiveButton" text="5" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Button fx:id="sixButton" text="6" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <Button fx:id="minusButton" text="-" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+        <Button fx:id="oneButton" text="1" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Button fx:id="twoButton" text="2" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Button fx:id="threeButton" text="3" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+        <Button fx:id="plusButton" text="+" GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+
+        <Button fx:id="plusMinusButton" text="+/-" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <Button fx:id="zeroButton" text="0" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        <Button fx:id="commaButton" text="," GridPane.rowIndex="4" GridPane.columnIndex="2"/>
+        <Button fx:id="equalsButton" text="=" GridPane.rowIndex="4" GridPane.columnIndex="3"/>
+
+    </GridPane>
+</VBox>

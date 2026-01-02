@@ -1,0 +1,42 @@
+@font-face {
+    font-family: "Digital-7";
+    src: url("fonts/digital-7.ttf");
+}
+VBox{
+-fx-background-color: #333333;
+-fx-font-size: 14px;
+-fx-font-family: "Digital-7";
+-fx-alignment: bottom-center;
+}
+
+Label{
+-fx-text-fill: white;
+-fx-alignment: center-right;
+
+}
+#equation{
+-fx-font-size: 50px;
+}
+#result{
+-fx-font-size: 80px;
+}
+GridPane{
+-fx-background-color: #1a1a1a;
+-fx-padding: 10;
+}
+Button{
+-fx-pref-width: 100;
+-fx-pref-height: 65;
+-fx-opacity: 0.9;
+-fx-cursor: hand;
+-fx-font-size: 35px;
+-fx-background-color: #636363;
+-fx-text-fill: white;
+-fx-background-radius: 8;
+}
+#equalsButton{
+-fx-background-color: #f8931f;
+}
+#clearEverythingButton{
+-fx-background-color: #ff4643;
+}
