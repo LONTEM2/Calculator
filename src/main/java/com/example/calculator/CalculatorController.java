@@ -10,11 +10,11 @@ import java.util.Objects;
 
 public class CalculatorController {
 
-    private BigDecimal firstNum;
+    private BigDecimal firstNum = BigDecimal.ZERO;
 
     private boolean firstNumCommaClicked;
 
-    private BigDecimal secondNum;
+    private BigDecimal secondNum = BigDecimal.ZERO;
 
     private boolean secondNumCommaClicked;
 
