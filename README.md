@@ -2,7 +2,7 @@
 
 A desktop calculator built with **Java** and **JavaFX**.
 
-<!-- Add a screenshot here: ![Screenshot](docs/screenshot.png) -->
+![Calculating in the app](docs/demo.gif)
 
 ## Features
 
