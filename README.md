@@ -1,38 +1,24 @@
-# 🧮 JavaFX Object-Oriented Calculator
+# JavaFX Calculator
 
-A simple **object-oriented calculator** built using **JavaFX**.  
-This project demonstrates the principles of object-oriented programming (OOP) in Java while creating a graphical calculator interface.  
+A desktop calculator built with **Java** and **JavaFX**.
 
----
+<!-- Add a screenshot here: ![Screenshot](docs/screenshot.png) -->
 
-## 🚀 Features
+## Features
 
-- ➕ Addition, subtraction, multiplication, and division  
-- 🔢 Supports decimal numbers  
-- 🧾 Clear and reset functionality  
-- 🖥️ User-friendly JavaFX interface  
-- 🛠️ Modular OOP design for maintainable code
+- Addition, subtraction, multiplication and division
+- `BigDecimal` arithmetic, so `0.1 + 0.2` gives exactly `0.3`
+- Decimal numbers, sign change, backspace, clear and clear everything
+- Layout in FXML, styling in CSS
 
----
+## Run
 
-## 🧠 Technologies
+Requires JDK 17 or newer. Maven is included through the wrapper.
 
-- [Java](https://www.oracle.com/java/)  
-- [JavaFX](https://openjfx.io/)  
-- Object-Oriented Programming principles  
+```bash
+git clone https://github.com/LONTEM2/JavaFX-Object-OrientedCalculator.git
+cd JavaFX-Object-OrientedCalculator
+./mvnw javafx:run
+```
 
----
-
-## ⚙️ Installation & Running
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/yourusername/JavaFX-Calculator.git
-   
-2. **Open the project in your favorite IDE (IntelliJ, Eclipse, or NetBeans)**
-
-3. **Ensure JavaFX is configured properly in your IDE**
-
-4. **Build and run the project**
-
-5. **Use the calculator via the JavaFX interface**
+On Windows, use `mvnw.cmd javafx:run`.
